@@ -66,6 +66,8 @@ builder.Services.AddScoped<ICategoriaService, CategoriaService>();
 builder.Services.AddScoped<IAuthService, AuthService>();
 builder.Services.AddScoped<IUsuarioService, UsuarioService>();
 builder.Services.AddScoped<IClubesService, ClubesService>();
+builder.Services.AddScoped<IJugadoresService, JugadoresService>();
+builder.Services.AddScoped<IComisionDirectivaService, ComisionDirectivaService>();
 builder.Services.AddAuthentication(
     JwtBearerDefaults.AuthenticationScheme)
     .AddJwtBearer(options =>
