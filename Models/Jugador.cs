@@ -26,6 +26,7 @@ public partial class Jugador
     public virtual Categoria IdCategoriaNavigation { get; set; } = null!;
 
     public virtual Clubfutbol IdClubNavigation { get; set; } = null!;
+    public string? ImagenPerfil { get; set; }
 
     //public virtual ICollection<Pasejugador> Pasejugadors { get; set; } = new List<Pasejugador>();
 }

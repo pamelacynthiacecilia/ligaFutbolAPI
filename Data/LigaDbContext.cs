@@ -160,7 +160,9 @@ public partial class LigaDbContext : DbContext
             entity.Property(e => e.Nombre)
                 .HasMaxLength(100)
                 .HasColumnName("nombre");
-
+            entity.Property(e => e.ImagenPerfil)
+                .HasMaxLength(255)
+                .HasColumnName("imagenPerfil");
             entity.HasOne(d => d.IdCategoriaNavigation).WithMany(p => p.Jugadors)
                 .HasForeignKey(d => d.IdCategoria)
                 .OnDelete(DeleteBehavior.ClientSetNull)
